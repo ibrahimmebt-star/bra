@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clothing</title>
+    <!--Link CSS-->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="main_body">
+    <!--Header Part-->
+    <header>
+      <img
+        class="logo_image"
+        src="images/shopping-logo-design-template-6bc88430ababccbb7cdca0addfc44748_screen.jpg"
+        alt="logo"
+      />
+      <h1>Mega Shop DZ</h1>
+    </header>
+
+    <!--Navbar Part-->
+    <nav>
+      <!--Links To The Others Pages-->
+      <div>
+        <a href="main.html">
+          <button type="button" id="main">Main</button>
+        </a>
+        <a href="electronics.html">
+          <button type="button" id="clothing">Electronics</button>
+        </a>
+        <a href="books.html">
+          <button type="button" id="books">Books</button>
+        </a>
+      </div>
+      <button type="button" id="shopping_card_btn">🛒 shopping Cart</button>
+    </nav>
+
+    <!--Main Part-->
+    <main class="products_main">
+      <!--Clothing Catigory-->
+      <div class="products">
+        <h2 style="color: rgb(255, 255, 255)">Clothing</h2>
+
+        <!--Presentation of the product-->
+        <article class="product_card">
+          <!--Product Image-->
+          <img src="images/OIP (7).webp" alt="product image" />
+          <div>
+            <!--Product Name-->
+            <h3 class="name">Classic Black Crewneck</h3>
+            <!--Product Description-->
+            <p>
+              A versatile, high-quality t-shirt made from soft, breathable
+              fabric. Featuring a tailored fit and a deep black finish, it is
+              the perfect essential for everyday comfort and layering.
+            </p>
+
+            <div>
+              <!--Product Price-->
+              <ins style="color: darkgreen"
+                >Price:<span class="price">7599</span>DA</ins
+              >
+              <!--Product Countity-->
+              <label for="count">Countity:</label>
+              <input
+                type="number"
+                value="1"
+                min="1"
+                id="count"
+                class="countity"
+              />
+              <!--Add To Shopping Cart Button-->
+              <button type="button" class="add_to_card_btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <!--Presentation of the product-->
+        <article class="product_card">
+          <!--Product Image-->
+          <img src="images/OIP (8).webp" alt="product image" />
+          <div>
+            <!--Product Name-->
+            <h3 class="name">Classic Athletic Joggers</h3>
+            <!--Product Description-->
+            <p>
+              Tapered athletic pants with a comfortable drawstring waist and
+              iconic side stripes. Designed for both performance and casual
+              style.
+            </p>
+
+            <div>
+              <!--Product Price-->
+              <ins style="color: darkgreen"
+                >Price:<span class="price">6499</span>DA</ins
+              >
+              <!--Product Countity-->
+              <label for="count">Countity:</label>
+              <input
+                type="number"
+                value="1"
+                min="1"
+                id="count"
+                class="countity"
+              />
+              <!--Add To Shopping Cart Button-->
+              <button type="button" class="add_to_card_btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <!--Presentation of the product-->
+        <article class="product_card">
+          <!--Product Image-->
+          <img src="images/r1.jpg" alt="product image" />
+          <div>
+            <!--Product Name-->
+            <h3 class="name">Nike Air Force black</h3>
+            <!--Product Description-->
+            <p>
+              The Nike Air Force 1 Low '07 Black is a timeless icon in the world
+              of athletic footwear, combining a rugged, classic design with 
+              everyday comfort. It features a smooth black leather upper, 
+              a durable rubber outsole with comfortable "Air" technology, making it a versatile shoe suitable for any look.
+            </p>
+
+            <div>
+              <!--Product Price-->
+              <ins style="color: darkgreen"
+                >Price:<span class="price">23500</span>DA</ins
+              >
+              <!--Product Countity-->
+              <label for="count">Countity:</label>
+              <input
+                type="number"
+                value="1"
+                min="1"
+                id="count"
+                class="countity"
+              />
+              <!--Add To Shopping Cart Button-->
+              <button type="button" class="add_to_card_btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <!--Presentation of the product-->
+        <article class="product_card">
+          <!--Product Image-->
+          <img
+            src="images/724079280f79dcf8512b14202b39f892.jpg"
+            alt="product image"
+          />
+          <div>
+            <!--Product Name-->
+            <h3 class="name">casquette</h3>
+            <!--Product Description-->
+            <p>
+              A cap is a soft or semi-rigid head covering, usually made of fabric, leather
+               or synthetic material, characterized by a crown (the part that covers the head)
+                and a rigid visor at the front.
+            </p>
+
+            <div>
+              <!--Product Price-->
+              <ins style="color: darkgreen"
+                >Price:<span class="price">3000</span>DA</ins
+              >
+              <!--Product Countity-->
+              <label for="count">Countity:</label>
+              <input
+                type="number"
+                value="1"
+                min="1"
+                id="count"
+                class="countity"
+              />
+              <!--Add To Shopping Cart Button-->
+              <button type="button" class="add_to_card_btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!--Sides Part-->
+      <article class="sides">
+        <div>
+          <h3>Shopping Guidelines</h3>
+          <!--First Side To display Shopping Guidelines-->
+          <aside class="side1">
+            <p>
+              🛍️ Welcome to our store! Enjoy a smooth shopping experience.
+              <br />
+              <br />
+              🚚 Fast delivery available to all regions.
+              <br />
+              <br />
+              💳 Multiple payment methods supported (Cash on Delivery, Card).
+              <br />
+              <br />
+              🔄 Easy returns within 7 days of purchase.
+              <br />
+              <br />
+              📦 Items must be unused and in original packaging for return.
+              <br />
+              <br />
+              📞 Customer support available 24/7 for any help.
+            </p>
+          </aside>
+          <h3>Cart Summary</h3>
+          <!--First Side To display Shopping Guidelines-->
+          <aside class="side2">
+            <p>
+              Items in cart:
+              <span class="total_nbr_items" style="color: rgb(0, 0, 0)">0</span>
+              <br />
+              <br />
+              Total price:
+              <span class="total_price" style="color: rgb(0, 0, 0)">0</span> DA
+            </p>
+          </aside>
+        </div>
+      </article>
+    </main>
+
+    <!--Footer Part-->
+    <footer class="footer_submit">
+      <!--Display The final Total Price-->
+      <button type="submit" class="checkout">Ckeckout</button>
+    </footer>
+
+    <!--Shopping Cart-->
+    <div class="shopping_card">
+      <!--Exit Button-->
+      <div class="exit_btn">
+        <button type="button" id="exit_btn">✖️</button>
+      </div>
+      <h2>
+        List of Items:
+        <hr />
+      </h2>
+      <!--Space For The Products That We Will Add-->
+      <div class="shop_items"></div>
+    </div>
+
+    <!--Link JS-->
+    <script src="script.js"></script>
+  </body>
+</html>
